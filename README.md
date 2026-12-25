@@ -4,11 +4,11 @@ Computer Science student at **TH Köln, Campus Gummersbach** · [LinkedIn](https
 
 I build web applications and explore how to test AI-assisted software. I co-founded KI-Klub, where students meet weekly to try out AI tools and build their own projects. I'm looking for a working student role in software development or AI engineering in Germany.
 
-## [Office Booking App](https://github.com/mustidon/Mustafa_Abdulkader_Probeaufgabe_Keravonos)
+## [Office Booking App](https://github.com/mustidon/office-booking-app)
 
 I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule mattered from the start: if a meeting ends at 10:00, the next one can start at 10:00. I separated the overlap check from the interface and tested it in Python.
 
-[View the app screenshots](https://github.com/mustidon/Mustafa_Abdulkader_Probeaufgabe_Keravonos#readme) · [Read the booking logic](https://github.com/mustidon/Mustafa_Abdulkader_Probeaufgabe_Keravonos/blob/main/backend/app/services/availability_service.py) · [Explore the tests](https://github.com/mustidon/Mustafa_Abdulkader_Probeaufgabe_Keravonos/blob/main/backend/tests/test_availability_service.py)
+[View the app screenshots](https://github.com/mustidon/office-booking-app#readme) · [Read the booking logic](https://github.com/mustidon/office-booking-app/blob/main/backend/app/services/availability_service.py) · [Explore the tests](https://github.com/mustidon/office-booking-app/blob/main/backend/tests/test_availability_service.py)
 
 ## University projects
 
