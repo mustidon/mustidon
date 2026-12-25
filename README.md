@@ -14,7 +14,7 @@ I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule 
 
 - **ImmoFlow** — I helped set up the Spring Boot application structure and PostgreSQL migrations with Flyway for our team project.
 - **Agentic Software Engineering** — I developed an AI agent and checked its behavior against acceptance criteria, including cases where it should take no action.
-- **Fly brain simulation** — I'm working on a simulation of a fly's brain as part of my distributed systems coursework.
+- **[Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md)** — Our four-person team is investigating when distributing a simulation across multiple machines saves more time than it costs in communication. See our architecture and benchmark plan.
 
 ## Languages and tools
 
