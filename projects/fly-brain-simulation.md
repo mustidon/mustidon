@@ -1,6 +1,16 @@
 # Fly brain simulation · Distributed systems
 
-**TH Köln · Four-person student project · Design and benchmark plan, October 2026**
+**TH Köln · Four-person student project · Godot demo and distributed systems design · October–December 2026**
+
+## My contribution · Godot and C#
+
+I built the 3D demo in which a virtual fly moves through a kitchen. I worked on flight control, an orbit camera and an on-screen display so the team could follow the fly's movement.
+
+**How do you tell whether the fly actually avoids obstacles?** Reaching the destination alone isn't enough: the fly could bump into furniture along the way. I improved the flight controller and verified one complete cycle through the targets without touching an obstacle. That result applies to the tested scenario.
+
+I documented two mouse-based target selection tests, provided a startup script and recorded smoke-test results in JSON so teammates could repeat the demo and compare runs.
+
+## Team research question
 
 Can four computers simulate a network faster than one when they have to exchange data at every step? In our project, a virtual fruit fly in Godot gives us a practical way to ask that question: how much time passes between sensing an obstacle and receiving a movement command?
 
