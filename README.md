@@ -12,12 +12,12 @@ I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule 
 
 ## University projects
 
+- **[Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md)** — I built a 3D flight demo in Godot with C# for our distributed systems project. I improved obstacle avoidance and verified that the fly could complete a route through a virtual kitchen without touching any obstacles.
 - **ImmoFlow** — I helped set up the Spring Boot application structure and PostgreSQL migrations with Flyway for our team project.
 - **Agentic Software Engineering** — I developed an AI agent and checked its behavior against acceptance criteria, including cases where it should take no action.
-- **[Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md)** — Our four-person team is investigating when distributing a simulation across multiple machines saves more time than it costs in communication. See our architecture and benchmark plan.
 
 ## Languages and tools
 
-**Languages** · Python, Java, Kotlin, C, JavaScript, SQL
+**Languages** · Python, Java, Kotlin, C#, C, JavaScript, SQL
 
 ![Python](https://img.shields.io/badge/Python-253449?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-253449?style=flat&logo=fastapi&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-253449?style=flat&logo=vuedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-253449?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-253449?style=flat&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-253449?style=flat&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-253449?style=flat&logo=git&logoColor=white)
