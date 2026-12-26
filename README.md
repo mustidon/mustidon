@@ -13,8 +13,8 @@ I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule 
 ## University projects
 
 - **[Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md)** — I built a 3D flight demo in Godot with C# for our distributed systems project. I improved obstacle avoidance and verified that the fly could complete a route through a virtual kitchen without touching any obstacles.
-- **ImmoFlow** — I helped set up the Spring Boot application structure and PostgreSQL migrations with Flyway for our team project.
-- **Agentic Software Engineering** — I developed an AI agent and checked its behavior against acceptance criteria, including cases where it should take no action.
+- **[ImmoFlow](https://github.com/mustidon/mustidon/blob/main/projects/immoflow.md)** — I helped build a seven-module Spring Boot application with PostgreSQL and Flyway. I wrote tests for module boundaries, access rules and document analysis.
+- **[CampusMensa · Agentic Software Engineering](https://github.com/mustidon/mustidon/blob/main/projects/campusmensa.md)** — I used OpenCode to build meal pre-ordering and cancellation. I tested the agent’s workflow by deliberately breaking a payment rule: would a student with exactly €4.50 still be able to buy a €4.50 meal?
 
 ## Languages and tools
 
