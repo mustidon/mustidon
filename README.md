@@ -9,11 +9,11 @@ I build web apps and test how they behave at the edges. What happens when two bo
 
 ## Projects you can try
 
-### [Ticket Lens](https://github.com/mustidon/ticket-lens) · Python, FastAPI, JavaScript
+### [Ticket Lens](https://github.com/mustidon/ticket-lens) · Python, FastAPI, JavaScript, SQLite
 
-Try **“VPN und Drucker”** in the [live demo](https://mustidon.github.io/ticket-lens/). The browser classifier asks for clarification when two teams score too close together. The optional Python API also checks word fragments to recognize German compounds like “Druckerproblem”.
+Try **“VPN und Drucker”** in the [live demo](https://mustidon.github.io/ticket-lens/). The browser classifier asks for clarification when two teams score too close together. The optional Python API also checks word fragments to recognize German compounds like “Druckerproblem”. In the [local Docker demo](https://github.com/mustidon/ticket-lens#review-a-prediction-locally), a reviewer can assign the ticket to a team. SQLite keeps the decision without storing the ticket text.
 
-[Python API](https://github.com/mustidon/ticket-lens/blob/main/api.py) · [Model comparison](https://github.com/mustidon/ticket-lens#why-two-models) · [27 automated tests](https://github.com/mustidon/ticket-lens/actions/workflows/tests.yml) · [Latest changes](https://github.com/mustidon/ticket-lens/commits/main/)
+[Python API](https://github.com/mustidon/ticket-lens/blob/main/api.py) · [Model comparison](https://github.com/mustidon/ticket-lens#why-two-models) · [Tests & Docker persistence check](https://github.com/mustidon/ticket-lens/actions/workflows/tests.yml) · [Latest changes](https://github.com/mustidon/ticket-lens/commits/main/)
 
 ### [Office Booking App](https://github.com/mustidon/office-booking-app) · Python, FastAPI, Vue
 
