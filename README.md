@@ -1,29 +1,32 @@
 # Mustafa Abdulkader
 
-Computer Science student at **TH Köln, Campus Gummersbach** · [LinkedIn](https://www.linkedin.com/in/mustafa-abdulkader-ab9206176/) · [KI-Klub](https://ki-klub.pages.dev/)
+**Computer Science · TH Köln, Campus Gummersbach**  
+Open to working student roles in software development and AI engineering in Germany.
 
-I build web applications and explore how to test AI-assisted software. I co-founded KI-Klub, where students meet weekly to try out AI tools and build their own projects. I'm looking for a working student role in software development or AI engineering in Germany.
+I build web apps and test how they behave at the edges. What happens when two bookings touch, or when a support ticket fits two teams equally well? I also co-founded [KI-Klub](https://ki-klub.pages.dev/), where students build small AI projects together.
 
-## [Ticket Lens](https://github.com/mustidon/ticket-lens)
+[LinkedIn](https://www.linkedin.com/in/mustafa-abdulkader-ab9206176/) · [Live demo](https://mustidon.github.io/ticket-lens/)
 
-A browser-based classifier for German IT requests. It compares a ticket with 32 fictional examples using **TF-IDF and cosine similarity**. If two teams score almost equally, it asks for clarification. Try “VPN und Drucker” to see why.
+## Projects you can try
 
-[Open the live demo](https://mustidon.github.io/ticket-lens/) · [Read the classifier](https://github.com/mustidon/ticket-lens/blob/main/classifier.js) · [Explore 20 tests](https://github.com/mustidon/ticket-lens/blob/main/classifier.test.js)
+### [Ticket Lens](https://github.com/mustidon/ticket-lens) · JavaScript, TF-IDF
 
-## [Office Booking App](https://github.com/mustidon/office-booking-app)
+Try **“VPN und Drucker”** in the [live demo](https://mustidon.github.io/ticket-lens/). The classifier compares German support requests with 32 synthetic examples. When the best two teams score too close together, it asks for clarification instead of guessing.
 
-I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule mattered from the start: if a meeting ends at 10:00, the next one can start at 10:00. I separated the overlap check from the interface and tested it in Python.
+[Classifier](https://github.com/mustidon/ticket-lens/blob/main/classifier.js) · [20 test cases](https://github.com/mustidon/ticket-lens/blob/main/classifier.test.js) · [Latest changes](https://github.com/mustidon/ticket-lens/commits/main/)
 
-[View the app screenshots](https://github.com/mustidon/office-booking-app#readme) · [Read the booking logic](https://github.com/mustidon/office-booking-app/blob/main/backend/app/services/availability_service.py) · [Explore the tests](https://github.com/mustidon/office-booking-app/blob/main/backend/tests/test_availability_service.py)
+### [Office Booking App](https://github.com/mustidon/office-booking-app) · Python, FastAPI, Vue
+
+A room booked from 09:00 to 10:00 should be available at 10:00, but not at 09:59. I isolated this rule from the interface so it can be tested independently.
+
+[Screenshots](https://github.com/mustidon/office-booking-app#readme) · [Booking logic](https://github.com/mustidon/office-booking-app/blob/main/backend/app/services/availability_service.py) · [Tests](https://github.com/mustidon/office-booking-app/blob/main/backend/tests/test_availability_service.py) · [Latest changes](https://github.com/mustidon/office-booking-app/commits/main/)
 
 ## University projects
 
-- **[Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md)** — I built a 3D flight demo in Godot with C# for our distributed systems project. I improved obstacle avoidance and verified that the fly could complete a route through a virtual kitchen without touching any obstacles.
-- **[ImmoFlow](https://github.com/mustidon/mustidon/blob/main/projects/immoflow.md)** — I helped build a seven-module Spring Boot application with PostgreSQL and Flyway. I wrote tests for module boundaries, access rules and document analysis.
-- **[CampusMensa · Agentic Software Engineering](https://github.com/mustidon/mustidon/blob/main/projects/campusmensa.md)** — I used OpenCode to build meal pre-ordering and cancellation. I tested the agent’s workflow by deliberately breaking a payment rule: would a student with exactly €4.50 still be able to buy a €4.50 meal?
-
-## Languages and tools
+| Project | My contribution |
+| --- | --- |
+| [CampusMensa](https://github.com/mustidon/mustidon/blob/main/projects/campusmensa.md) | Tested an AI coding workflow by deliberately breaking the exact-balance rule for a €4.50 meal. A regression test blocked the commit. |
+| [ImmoFlow](https://github.com/mustidon/mustidon/blob/main/projects/immoflow.md) | Helped build a seven-module Spring Boot application with PostgreSQL and Flyway. Wrote tests for module boundaries and access rules. |
+| [Fly brain simulation](https://github.com/mustidon/mustidon/blob/main/projects/fly-brain-simulation.md) | Built a 3D flight demo in Godot and C#. Verified a collision-free route through a virtual kitchen. |
 
 **Languages** · Python, Java, Kotlin, C#, C, JavaScript, SQL
-
-![Python](https://img.shields.io/badge/Python-253449?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-253449?style=flat&logo=fastapi&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-253449?style=flat&logo=vuedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-253449?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-253449?style=flat&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-253449?style=flat&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-253449?style=flat&logo=git&logoColor=white)
