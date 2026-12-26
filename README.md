@@ -4,6 +4,12 @@ Computer Science student at **TH Köln, Campus Gummersbach** · [LinkedIn](https
 
 I build web applications and explore how to test AI-assisted software. I co-founded KI-Klub, where students meet weekly to try out AI tools and build their own projects. I'm looking for a working student role in software development or AI engineering in Germany.
 
+## [Ticket Lens](https://github.com/mustidon/ticket-lens)
+
+A browser-based classifier for German IT requests. It compares a ticket with 32 fictional examples using **TF-IDF and cosine similarity**. If two teams score almost equally, it asks for clarification. Try “VPN und Drucker” to see why.
+
+[Open the live demo](https://mustidon.github.io/ticket-lens/) · [Read the classifier](https://github.com/mustidon/ticket-lens/blob/main/classifier.js) · [Explore 20 tests](https://github.com/mustidon/ticket-lens/blob/main/classifier.test.js)
+
 ## [Office Booking App](https://github.com/mustidon/office-booking-app)
 
 I built a **Vue and FastAPI** app for booking desks and meeting rooms. One rule mattered from the start: if a meeting ends at 10:00, the next one can start at 10:00. I separated the overlap check from the interface and tested it in Python.
