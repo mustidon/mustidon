@@ -9,11 +9,11 @@ I build web apps and test how they behave at the edges. What happens when two bo
 
 ## Projects you can try
 
-### [Ticket Lens](https://github.com/mustidon/ticket-lens) · JavaScript, TF-IDF
+### [Ticket Lens](https://github.com/mustidon/ticket-lens) · Python, FastAPI, JavaScript
 
-Try **“VPN und Drucker”** in the [live demo](https://mustidon.github.io/ticket-lens/). The classifier compares German support requests with 32 synthetic examples. When the best two teams score too close together, it asks for clarification instead of guessing.
+Try **“VPN und Drucker”** in the [live demo](https://mustidon.github.io/ticket-lens/). The browser classifier asks for clarification when two teams score too close together. The optional Python API also checks word fragments to recognize German compounds like “Druckerproblem”.
 
-[Classifier](https://github.com/mustidon/ticket-lens/blob/main/classifier.js) · [20 test cases](https://github.com/mustidon/ticket-lens/blob/main/classifier.test.js) · [Latest changes](https://github.com/mustidon/ticket-lens/commits/main/)
+[Python API](https://github.com/mustidon/ticket-lens/blob/main/api.py) · [Model comparison](https://github.com/mustidon/ticket-lens#why-two-models) · [27 automated tests](https://github.com/mustidon/ticket-lens/actions/workflows/tests.yml) · [Latest changes](https://github.com/mustidon/ticket-lens/commits/main/)
 
 ### [Office Booking App](https://github.com/mustidon/office-booking-app) · Python, FastAPI, Vue
 
